@@ -1063,25 +1063,57 @@ import java.util.Scanner;
 //         }
 //     }
 // }
-class Demo{
-    public static void main(String[] args){
-        Scanner scan = new Scanner(System.in);
-        System.out.println("Enter your Alphabet:");
-        char alphabet = scan.next().charAt(0);
-        
-        switch(Character.toLowerCase(alphabet)){
-            case 'a':
-            case 'e':
-            case 'i':
-            case 'o':
-            case 'u':
-            System.out.println("Vowel");
-            break;
-            default:
-                if(alphabet >= 'a'&& alphabet <= 'z')
-                    System.out.println("Consonant");
-                else if(alphabet >= 'A' && alphabet <='Z')
-                    System.out.println("Consonant");
-        }
-    }
-}
+// // 
+// class Demo{
+//        public static void main(String[] args) {
+//         Scanner scan = new Scanner(System.in);
+
+//         System.out.println("Enter N:");
+//         int n = scan.nextInt();
+
+//         int count = 0;
+//         int num = 1;
+
+//         while (count < n) {
+//             System.out.println(num);
+//             num += 2;
+//             count++;
+//         }
+//     }
+// }
+
+// class Demo{
+//     public static void main (String[] args){
+// Scanner scan = new Scanner(System.in);
+
+// System.out.println("Enter Your Name:");
+// String name = scan.nextLine();
+// System.out.println("---*User Details*-----");
+// System.out.println(name);
+//     }
+// }
+
+// class Demo{
+//     public static void main(String[] args){
+//      Scanner scan = new Scanner(System.in);
+//      System.out.println("Enter Your First Number");
+//      int a = scan.nextInt();
+//      System.out.println("Enter Your Seround Number");
+//      int b = scan.nextInt();
+
+
+
+
+
+//         if(a>b){
+// System.out.println("A is Grader Than B");
+//         }
+//         else if(a==b){
+//             System.out.println("Both Are Equla");
+//         }
+//         else{
+//             System.out.println("B is Grater Then A ");
+//         }
+//     }
+// }
+
